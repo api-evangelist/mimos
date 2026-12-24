@@ -66,11 +66,21 @@
 
 Mimos provides a unified platform for plaintiff‑side law firms to streamline case acquisition, intake, and development. The SaaS solution connects intake forms, document management, and workflow automation, enabling firms to capture leads, manage client information, and coordinate case preparation more efficiently. By centralizing these processes, Mimos aims to reduce administrative overhead and accelerate the path from potential claim to active litigation.
 
-**Areas:** Company
+**Areas:** Intake Operations · Revenue Recovery · Case Development · Growth Optimization · Agencies · MSOs · Platform
 
 ## Mimos on APIs.io
 
 Everything profiled for Mimos is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/mimos/](https://apis.io/providers/mimos/)** — or go straight to one of the APIs or properties below.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Mimos Domain Security](https://apis.io/security/mimos/mimos-domain-security/)
 
 ## Where to find this API
 
@@ -80,7 +90,59 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-Not yet rated. See [apis.io/providers/mimos/](https://apis.io/providers/mimos/).
+**Kin Score 3.5** — minimal · rubric 0.43.0 · scored 2026-12-24
+
+| Facet | Score |
+|---|---|
+| Discoverability | 44.6 |
+| Contract quality | 0.0 |
+| Contract governance | 0.0 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 0.0 |
+| Access clarity | 0.0 |
+
+**Agent readiness 17.8** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+
+**Regulatory alignment 8.9** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/mimos/](https://apis.io/providers/mimos/).
 
 ## How this profile is made
 
